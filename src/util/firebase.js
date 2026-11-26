@@ -3,14 +3,15 @@ import { getAuth } from 'firebase/auth';
 import { getDatabase } from 'firebase/database';
 
 const firebaseConfig = {
-  apiKey: 'AIzaSyC4Ztemku1Q8M-8v3lT8cw8kaDU9BotPbQ',
-  authDomain: 'diary-re.firebaseapp.com',
+  apiKey: 'AIzaSyDJf3vXrO2_63j0b-YZnsFcNxW1GFd9N6I',
+  authDomain: 'diary-6a9b6.firebaseapp.com',
   databaseURL:
-    'https://diary-re-default-rtdb.europe-west1.firebasedatabase.app',
-  projectId: 'diary-re',
-  storageBucket: 'diary-re.appspot.com',
-  messagingSenderId: '980668437577',
-  appId: '1:980668437577:web:0f0a74343c86da8bfd5b98',
+    'https://diary-6a9b6-default-rtdb.europe-west1.firebasedatabase.app',
+  projectId: 'diary-6a9b6',
+  storageBucket: 'diary-6a9b6.firebasestorage.app',
+  messagingSenderId: '622593025304',
+  appId: '1:622593025304:web:3921006991af205cbc6a6d',
+  measurementId: 'G-RLBN6QD71C',
 };
 
 initializeApp(firebaseConfig);
